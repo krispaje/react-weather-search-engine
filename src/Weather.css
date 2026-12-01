@@ -1,0 +1,38 @@
+.Weather {
+  border: 1px solid #dadde1;
+  color: rgb(135, 135, 135);
+  font-family: arial, sans-serif;
+  padding: 16px;
+
+  border-radius: 4px;
+}
+.Weather form {
+  margin-bottom: 20px;
+}
+.Weather ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.Weather h1 {
+  color: #878787;
+  margin: 20px 0 0 0;
+  display: block;
+
+  font-weight: 100;
+  font-size: 24px;
+  line-height: 29px;
+}
+
+.Weather li {
+  font-size: 16px;
+  font-weight: 100;
+  line-height: 19px;
+}
+.Weather .temperature {
+  font-weight: bold;
+  color: rgb(33, 33, 33);
+  font-size: 64px;
+  font-weight: 400;
+}

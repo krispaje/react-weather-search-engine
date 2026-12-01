@@ -1,9 +1,22 @@
 import "./App.css";
+import Weather from "./Weather";
 
 export default function App() {
   return (
     <div className="App">
-      <header className="App-header">hello</header>
+      <div className="container">
+        <Weather />
+        <footer>
+          This project was coded by Kris Pajė and is open sourced on{" "}
+          <a
+            href="https://github.com/krispaje/react-weather-search-engine"
+            target="_blank"
+            rel="noreferrer"
+          >
+            GitHub
+          </a>
+        </footer>
+      </div>
     </div>
   );
 }
