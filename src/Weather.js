@@ -28,14 +28,19 @@ export default function Weather() {
         <li>Wednesday 07:00</li>
         <li>Mostly Cloudy</li>
         <li>
-          <div className="row">
+          <div className="row mt-3">
             <div className="col-6">
-              <img
-                src="https://www.gstatic.com/weather/conditions/v4/svg/partly_cloudy_light.svg"
-                alt="Mostly Cloudy"
-              />
-              <span className="temperature">6</span>
-              <span className="unit">°C</span>
+              <div className="clearfix">
+                <img
+                  src="https://www.gstatic.com/weather/conditions/v4/svg/partly_cloudy_light.svg"
+                  alt="Mostly Cloudy"
+                  className="float-start"
+                />
+                <div className="float-start">
+                  <span className="temperature">6</span>
+                  <span className="unit">°C</span>
+                </div>
+              </div>
             </div>
             <div className="col-6 ">
               <ul>
