@@ -19,8 +19,7 @@ export default function Weather(props) {
       description: response.data.condition.description,
       humidity: response.data.temperature.humidity,
 
-      iconUrl:
-        "https://www.gstatic.com/weather/conditions/v4/svg/partly_cloudy_light.svg",
+      iconUrl: response.data.condition.icon_url,
     });
   }
   function search() {
