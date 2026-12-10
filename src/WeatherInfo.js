@@ -18,7 +18,6 @@ export default function WeatherInfo(props) {
                 <img
                   src={props.data.iconUrl}
                   alt={props.data.description}
-                  alt="Mostly Cloudy"
                   className="float-start"
                 />
                 <div className="float-start">
